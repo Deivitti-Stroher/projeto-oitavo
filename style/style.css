@@ -98,31 +98,31 @@ font-family: var(--fonte01);
 
 #auto {
     background-image: url('../imagens/auto.jpg');
-    background-position: right center;
+    background-position: center center;
 }
 
 #nada {
     background-image: url('../imagens/nada.png');
-    background-position: right center;
+    background-position: center center;
 }
 
 #alteri {
     background-image: url('../imagens/alteri.png');
-    background-position: right center;
+    background-position: center center;
 }
 
 #breja {
     background-image: url('../imagens/breja.png');
-    background-position: right center;
+    background-position: center center;
 }
 
 #inferno {
     background-image: url('../imagens/inferno.png');
-    background-position: right center;
+    background-position: center center;
 }
 
 #oito {
    background-image: url('../imagens/888.png'); 
-   background-position: right center;
+   background-position: center center;
 } 
 
